@@ -1,5 +1,9 @@
 # Versions
 
+## 0.9.2
+
+- **Sharp text when the windows are scaled.** In the Foundry 13 desktop app, if something (another module, for example) showed the windows at a scale other than 100%, all the text inside the Freeform Sheet came out blurry. Only the title of the window stayed sharp.
+
 ## 0.9.1
 
 Fixes for the window of the Freeform Sheet.

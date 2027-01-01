@@ -1,5 +1,9 @@
 # Versões
 
+## 0.9.2
+
+- **Texto nítido quando as janelas têm a escala alterada.** No aplicativo do Foundry 13, se algo (outro módulo, por exemplo) mostrava as janelas numa escala diferente de 100%, todo o texto dentro da Ficha Livre saía borrado. Só o título da janela continuava nítido.
+
 ## 0.9.1
 
 Correções na janela da Ficha Livre.
