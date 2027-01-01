@@ -42,12 +42,18 @@ Valores que o sistema calcula sozinho, como uma CA derivada da armadura, aparece
 
 Solte um item vindo de um compêndio ou da barra lateral em qualquer lugar da página, e ele é adicionado ao personagem como na ficha do sistema. No D&D 5e e no Pathfinder 2e, a lista embaixo do cursor decide onde o item entra: uma magia solta na lista de magias de um círculo, por exemplo, vai para aquele círculo.
 
+## O tamanho da janela
+
+Arraste o canto de baixo, à direita, para mudar o tamanho da janela. A página acompanha a largura, e rola se não couber na altura. A ficha passa a abrir com esse tamanho: cada jogador tem o seu para cada personagem, guardado no navegador em que foi escolhido.
+
+Uma ficha que você nunca redimensionou abre num tamanho que mostra o máximo da página que a sua tela permite.
+
 ## A aba Ficha padrão
 
 A última aba é a ficha do próprio sistema, inteira e funcionando como sempre, dentro da mesma janela. Ela serve para tudo o que as páginas não cobrem: criação de personagem, configurações do sistema, abas que você não quis levar para a sua arte.
 
 - Se você [personalizou a ficha do sistema](/pt/guia/personalizar-a-ficha), ela aparece personalizada aqui também, e o lápis desta aba abre o personalizador.
-- A janela alarga quando esta aba abre, para a ficha do sistema caber.
+- A janela alarga quando esta aba abre, para a ficha do sistema caber. Se você mudar o tamanho nesta aba, ela fica com o tamanho que você escolheu.
 - A aba pode ser renomeada ou desligada no editor, em [Páginas](/pt/guia/paginas-e-fundos#a-aba-da-ficha-padrao).
 
 No menu de três pontos do topo da janela ficam:

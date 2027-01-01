@@ -1,5 +1,13 @@
 # Versions
 
+## 0.9.1
+
+Fixes for the window of the Freeform Sheet.
+
+- **The sheet opens with the size you left it.** Drag the corner of the window, and it opens like that from then on, for each player and each character. See [The size of the window](/guide/freeform-sheet#the-size-of-the-window).
+- **The corner works in the Standard Sheet tab too.** The system's sheet covered it.
+- **Sharper text on screens set to 125% or 150%.** At some window sizes, all the text of the page came out blurry. On screens set to 175%, or with the browser's zoom at 90% or 110%, it can still happen: resize the window a little and the text is sharp again.
+
 ## 0.9.0
 
 - **One look for the whole table.** In **Customize sheet** and in the layout editor, **Where it applies** lets the GM save a look for every sheet of a kind. They all open like that, the ones created later too, and open sheets change right away. A character with a look of its own keeps it. See [One look for the whole table](/guide/table-look).

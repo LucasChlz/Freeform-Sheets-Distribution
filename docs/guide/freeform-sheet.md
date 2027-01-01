@@ -42,12 +42,18 @@ Values the system calculates on its own, such as an armor class derived from arm
 
 Drop an item from a compendium or from the sidebar anywhere on the page, and it is added to the character as on the system sheet. On D&D 5e and Pathfinder 2e, the list under the cursor decides where the item goes: a spell dropped on the list of a spell level, for example, goes to that level.
 
+## The size of the window
+
+Drag the bottom right corner of the window to resize it. The page follows the width, and scrolls if it does not fit in the height. The sheet opens with that size from then on: each player has a size of their own for each character, kept in the browser where it was chosen.
+
+A sheet you never resized opens with a size that shows as much of the page as your screen allows.
+
 ## The Standard Sheet tab
 
 The last tab is the system's own sheet, whole and working as always, inside the same window. It covers everything the pages don't: character creation, system settings, tabs you did not bring to your art.
 
 - If you [customized the system's sheet](/guide/customize-sheet), it shows customized here too, and the pencil of this tab opens the customizer.
-- The window widens when this tab opens, so the system sheet fits.
+- The window widens when this tab opens, so the system sheet fits. If you resize it here, it keeps the size you chose.
 - The tab can be renamed or turned off in the editor, under [Pages](/guide/pages-and-backgrounds#the-standard-sheet-tab).
 
 The three-dot menu at the top of the window has:

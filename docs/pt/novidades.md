@@ -1,5 +1,13 @@
 # Versões
 
+## 0.9.1
+
+Correções na janela da Ficha Livre.
+
+- **A ficha abre do tamanho que você deixou.** Arraste o canto da janela e ela passa a abrir assim, para cada jogador e cada personagem. Veja [O tamanho da janela](/pt/guia/ficha-livre#o-tamanho-da-janela).
+- **O canto também funciona na aba Ficha padrão.** A ficha do sistema cobria ele.
+- **Texto mais nítido em telas com escala de 125% ou 150%.** Em alguns tamanhos de janela, todo o texto da página saía borrado. Em telas de 175%, ou com o zoom do navegador em 90% ou 110%, ainda pode acontecer: mude um pouco o tamanho da janela e o texto volta a ficar nítido.
+
 ## 0.9.0
 
 - **Um visual para a mesa toda.** No **Personalizar ficha** e no editor de layout, **Onde vale** deixa o Mestre salvar um visual para todas as fichas de um tipo. Todas abrem assim, inclusive as criadas depois, e as fichas abertas mudam na hora. Quem tem visual próprio continua com ele. Veja [Um visual para a mesa toda](/pt/guia/visual-da-mesa).
