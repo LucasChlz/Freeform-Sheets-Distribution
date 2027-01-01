@@ -1,5 +1,16 @@
 # Versions
 
+## 0.8.1
+
+Fixes for the elements you add to the system's own sheet, found while testing them with Tidy 5e Sheets.
+
+- **Tidy 5e Sheets:** the copy of an ability keeps its name and its modifier, and the copy of a skill keeps its name. An ability you copied with 0.8.0 stays without them: add it again.
+- **Tidy 5e Sheets, classic sheet:** the copy of an ability goes beside it, and no longer inside its box.
+- The copy of a block that lies over others, such as the hit points on the portrait of Tidy's classic sheet, gets a place of its own. Before, it covered the original.
+- **Customize sheet** also tells you that the window is too narrow when a new element squeezes the block beside it.
+- **Tidy 5e Sheets, classic sheet:** someone who can only look at a character sees the values of its added elements, and no longer the value of the copied block.
+- The place of an element on Tidy's sheets no longer depends on names that can change when Tidy is updated.
+
 ## 0.8.0
 
 - **Add elements to the system's sheet.** In **Customize sheet**, **Add an element** copies a block of the sheet, with its look, to wherever you want, on any tab. Choose what each part of the copy shows: a text, a value to fill in, a checkbox, a bar that fills up or nothing. It can also make a roll of the system, roll a formula or use an item when clicked. Nothing of the system's sheet is replaced, and the look is read from the sheet itself, so it follows the system's updates. Tested on D&D 5e, Pathfinder 2e, Daggerheart and FateX, on Foundry 13 and 14. See [Add elements](/guide/add-elements), with a step by step for each system.

@@ -217,5 +217,6 @@ Com outro sistema, ou outra versão destes, você ainda pode adicionar elementos
 
 - **Os valores são seus, não do sistema.** Uma Sanidade que você adiciona não entra nas regras do sistema, e as outras rolagens não usam esse valor.
 - **Quando o bloco copiado não está na ficha** (um item que sumiu, uma parte que o sistema não mostra mais), o elemento não aparece, mas não se perde: o painel marca o elemento, e ele volta junto com o bloco. Em **Copiado de** você pode escolher outro.
-- **Outras fichas e janelas:** não testei elementos adicionados com o Tidy 5e Sheets nem com o módulo PopOut!. As janelas separadas do próprio Foundry 14 foram testadas no D&D 5e e no Daggerheart.
+- **O Tidy 5e Sheets** também funciona, a partir da versão 0.8.1 do Sheet Tailor: testado com o Tidy 13.10.5 no Foundry 13 (clássica e Quadrone) e o 14.1.2 no Foundry 14 (Quadrone). Na ficha clássica, uma cópia do bloco de idiomas e proficiências pode mostrar a linha errada enquanto a ficha está destravada para edição; ela volta ao normal quando você trava a ficha.
+- **Fichas em janela separada** mantêm os elementos adicionados: testado com o módulo PopOut! no Foundry 13 (D&D 5e, Tidy e FateX) e com o **Detach Window** do Foundry 14 (D&D 5e, Tidy e Daggerheart).
 - **Voltar para a versão 0.7:** ela não conhece os elementos adicionados. Eles não aparecem lá, e salvar uma personalização nela remove os elementos.

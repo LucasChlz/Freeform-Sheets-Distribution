@@ -1,5 +1,16 @@
 # Versões
 
+## 0.8.1
+
+Correções nos elementos que você adiciona na ficha do sistema, encontradas ao testar com o Tidy 5e Sheets.
+
+- **Tidy 5e Sheets:** a cópia de um atributo mantém o nome e o modificador, e a cópia de uma perícia mantém o nome. Um atributo copiado com a 0.8.0 continua sem eles: adicione de novo.
+- **Tidy 5e Sheets, ficha clássica:** a cópia de um atributo fica ao lado dele, e não mais dentro da caixa dele.
+- A cópia de um bloco que fica por cima de outros, como os pontos de vida no retrato da ficha clássica do Tidy, ganha um lugar só dela. Antes, ela cobria o original.
+- O **Personalizar ficha** também avisa que a janela está estreita quando um elemento novo espreme o bloco ao lado.
+- **Tidy 5e Sheets, ficha clássica:** quem só pode olhar um personagem vê os valores dos elementos adicionados, e não mais o valor do bloco copiado.
+- O lugar de um elemento nas fichas do Tidy não depende mais de nomes que podem mudar quando o Tidy é atualizado.
+
 ## 0.8.0
 
 - **Adicionar elementos na ficha do sistema.** Em **Personalizar ficha**, **Adicionar elemento** copia um bloco da ficha, com o visual dele, para onde você quiser, em qualquer aba. Escolha o que cada parte da cópia mostra: um texto, um valor para preencher, uma caixa de marcar, uma barra que enche ou nada. Ela também pode fazer uma rolagem do sistema, rolar uma fórmula ou usar um item ao ser clicada. Nada da ficha do sistema é substituído, e o visual é lido da própria ficha, então acompanha as atualizações do sistema. Testado no D&D 5e, no Pathfinder 2e, no Daggerheart e no FateX, no Foundry 13 e no 14. Veja [Adicionar elementos](/pt/guia/adicionar-elementos), com um passo a passo para cada sistema.

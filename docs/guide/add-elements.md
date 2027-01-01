@@ -215,5 +215,6 @@ With another system, or another version of these, you can still add elements, an
 
 - **The values are yours, not the system's.** A Sanity score you add does not enter the system's rules, and other rolls don't use it.
 - **When the copied block is not on the sheet** (an item that is gone, a part the system no longer shows), the element is not drawn, but it is not lost: the panel marks it, and it comes back with the block. **Copied from** lets you choose another one.
-- **Other sheets and windows:** I did not test added elements with Tidy 5e Sheets or with the PopOut! module. Foundry 14's own detached windows were tested on D&D 5e and Daggerheart.
+- **Tidy 5e Sheets** works too, from version 0.8.1 of Sheet Tailor: tested with Tidy 13.10.5 on Foundry 13 (classic and Quadrone) and 14.1.2 on Foundry 14 (Quadrone). On the classic sheet, a copy of the block with languages and proficiencies can show the wrong row while the sheet is unlocked for editing; it goes back to normal when you lock it.
+- **Sheets in their own window** keep the added elements: tested with the PopOut! module on Foundry 13 (D&D 5e, Tidy and FateX) and with Foundry 14's **Detach Window** (D&D 5e, Tidy and Daggerheart).
 - **Going back to version 0.7:** it does not know added elements. They don't show there, and saving a customization in it removes them.
