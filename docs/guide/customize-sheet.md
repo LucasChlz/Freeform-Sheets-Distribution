@@ -4,12 +4,12 @@ aiPortrait: true
 
 # Customize the system's sheet
 
-With **Customize sheet** you work on the system's own sheet: move blocks and change their size, hide what you don't use, change colors and put an image, GIF or video behind it. Since it is still the system's sheet, everything keeps working the same way: rolls, fields, dragging items and the system's updates.
+With **Customize sheet** you work on the system's own sheet: move blocks and change their size, hide what you don't use, change colors, [add elements of your own](/guide/add-elements) and put an image, GIF or video behind it. Since it is still the system's sheet, everything keeps working the same way: rolls, fields, dragging items and the system's updates.
 
 ![The D&D 5e sheet being customized: a block is dragged and artwork appears behind it](/media/01-customize-dnd5e.gif)
 
 ::: info How it works under the hood
-The module neither changes nor copies the system's sheet. A customization is only a set of visual adjustments applied to that window, plus an artwork layer behind it. It is stored on the character and shows for everyone who opens their sheet.
+The module does not change or replace the system's sheet. A customization is a set of visual adjustments applied to that window, plus an artwork layer behind it and the elements you add. It is stored on the character and shows for everyone who opens their sheet.
 :::
 
 ## Open the customizer
@@ -27,7 +27,7 @@ At the top are **Save customization**, undo, redo and the close button. Just bel
 - **Select and move:** clicks on the sheet select blocks. Nothing is rolled or edited by accident.
 - **Use the sheet:** clicks go through to the sheet, for example to open another tab of it and customize that one too.
 
-The panel has the sections **Selected block**, **Artwork**, **Changes**, **Templates and sharing** and **Keyboard and mouse**. At the bottom are the **Documentation** and **Discord** buttons.
+The panel has the sections **Added elements**, **Selected block**, **Artwork**, **Changes**, **Templates and sharing** and **Keyboard and mouse**. At the bottom are the **Documentation** and **Discord** buttons.
 
 ![The FateX sheet with the customizer open next to it: the aspects block is selected and a parchment artwork shows behind it](/img/en/personalizador.png)
 
@@ -79,6 +79,14 @@ Under **Style**:
 
 - **Background:** **As the sheet has it**, **Transparent (shows the artwork)** or **A color**. With **A color**, the **Background color** field appears.
 - **Text color:** applies to the block and to everything inside it, because sheets usually color each label separately.
+
+## Add elements of your own
+
+With **Add an element** you copy a block of the sheet, with its look, and choose what the copy shows: a value the system does not have, a bar, a box for notes or a roll.
+
+![The D&D 5e sheet with Sanity, Luck and Session notes added](/img/en/add-dnd5e-result.webp)
+
+The step by step, with images for D&D 5e, Pathfinder 2e, Daggerheart and FateX, is in [Add elements](/guide/add-elements).
 
 ## Artwork behind the sheet
 
@@ -133,10 +141,11 @@ In the **Templates and sharing** section:
 | Shortcut | What it does |
 | --- | --- |
 | Click | Selects the block |
-| Drag | Moves the block; the corner handle resizes it |
+| Drag | Moves the block; the corner handle resizes it. An added element goes to another place of the sheet |
 | <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> | Moves 1 pixel; with <kbd>Shift</kbd>, 10 pixels |
 | <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd> | Undo / redo |
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | Saves |
+| <kbd>Delete</kbd> | Removes the selected added element |
 | <kbd>Esc</kbd> | Clears the selection |
 | Mouse wheel | Scrolls the sheet |
 

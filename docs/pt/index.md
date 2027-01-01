@@ -24,7 +24,7 @@ hero:
 features:
   - icon: 🪡
     title: Personalize o que você já usa
-    details: Abra a sua ficha normalmente (D&D 5e, Pathfinder 2e, Daggerheart, FateX ou outro sistema), arraste os blocos para onde quiser, mude o tamanho, esconda o que não usa e coloque uma imagem, GIF ou vídeo atrás. Ela continua sendo a ficha do sistema.
+    details: Abra a sua ficha normalmente (D&D 5e, Pathfinder 2e, Daggerheart, FateX ou outro sistema), arraste os blocos para onde quiser, mude o tamanho, esconda o que não usa, adicione campos, barras e rolagens suas e coloque uma imagem, GIF ou vídeo atrás. Ela continua sendo a ficha do sistema.
     link: /pt/guia/personalizar-a-ficha
     linkText: Personalizar a ficha do sistema
   - icon: ⚡
@@ -48,7 +48,7 @@ features:
 
 O Sheet Tailor trabalha em dois níveis, e você escolhe quanto quer mudar.
 
-**Personalizar a ficha do sistema.** Você continua com a ficha que já conhece e só ajusta: muda blocos de lugar, troca cores, esconde o que não usa e põe uma arte por trás.
+**Personalizar a ficha do sistema.** Você continua com a ficha que já conhece e só ajusta: muda blocos de lugar, troca cores, esconde o que não usa, [adiciona elementos seus](/pt/guia/adicionar-elementos) e põe uma arte por trás.
 
 ![A ficha do D&D 5e sendo personalizada: um bloco é arrastado e uma arte aparece por trás](/media/01-customize-dnd5e.gif)
 
@@ -64,6 +64,7 @@ Os dois jeitos funcionam juntos: a ficha do sistema personalizada aparece també
 | --- | --- |
 | D&D 5e | dedicado: rolagens, itens, magias, avanço ao soltar classes |
 | Pathfinder 2e | dedicado: golpes com penalidade de ataques múltiplos, entradas de conjuração, condições |
+| Daggerheart | dedicado: rolagens de dualidade, cartas de domínio, descansos, adversários e companheiros |
 | FateX | dedicado: aspectos, consequências, estresse, perícias, façanhas |
 | Qualquer outro | pelo caminho dos dados, com a ficha do sistema na última aba |
 

@@ -24,7 +24,7 @@ hero:
 features:
   - icon: 🪡
     title: Customize what you're already used to
-    details: Open your sheet as usual (D&D 5e, Pathfinder 2e, Daggerheart, FateX or another system), drag its blocks wherever you want, change their size, hide what you don't use and put an image, GIF or video behind it. It is still the system's sheet.
+    details: Open your sheet as usual (D&D 5e, Pathfinder 2e, Daggerheart, FateX or another system), drag its blocks wherever you want, change their size, hide what you don't use, add fields, bars and rolls of your own and put an image, GIF or video behind it. It is still the system's sheet.
     link: /guide/customize-sheet
     linkText: Customize the system's sheet
   - icon: ⚡
@@ -48,7 +48,7 @@ features:
 
 Sheet Tailor works on two levels, and you choose how much you want to change.
 
-**Customize the system's sheet.** You keep the sheet you already know and only adjust it: move blocks, change colors, hide what you don't use and put artwork behind it.
+**Customize the system's sheet.** You keep the sheet you already know and only adjust it: move blocks, change colors, hide what you don't use, [add elements of your own](/guide/add-elements) and put artwork behind it.
 
 ![The D&D 5e sheet being customized: a block is dragged and artwork appears behind it](/media/01-customize-dnd5e.gif)
 
@@ -64,6 +64,7 @@ Both work together: the customized system sheet also shows in the last tab of th
 | --- | --- |
 | D&D 5e | dedicated: rolls, items, spells, advancement when classes are dropped |
 | Pathfinder 2e | dedicated: strikes with the multiple attack penalty, spellcasting entries, conditions |
+| Daggerheart | dedicated: duality rolls, domain cards, rests, adversaries and companions |
 | FateX | dedicated: aspects, consequences, stress, skills, stunts |
 | Any other | through the data path, with the system sheet in the last tab |
 

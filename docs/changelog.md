@@ -1,5 +1,12 @@
 # Versions
 
+## 0.8.0
+
+- **Add elements to the system's sheet.** In **Customize sheet**, **Add an element** copies a block of the sheet, with its look, to wherever you want, on any tab. Choose what each part of the copy shows: a text, a value to fill in, a checkbox, a bar that fills up or nothing. It can also make a roll of the system, roll a formula or use an item when clicked. Nothing of the system's sheet is replaced, and the look is read from the sheet itself, so it follows the system's updates. Tested on D&D 5e, Pathfinder 2e, Daggerheart and FateX, on Foundry 13 and 14. See [Add elements](/guide/add-elements), with a step by step for each system.
+- Added elements go along in the templates for the table and in exported customizations.
+- **Customize sheet:** on the D&D 5e sheet, clicking a bar selects the bar, and no longer the closed death saves behind it.
+- **Customize sheet:** the panel stays within reach when the sheet takes up the whole screen.
+
 ## 0.7.0
 
 - **Daggerheart support** (the Foundryborne system, 2.x on Foundry 14 and 1.9 on Foundry 13), for characters, adversaries and companions. The Freeform Sheet comes complete, with the tabs of the Daggerheart sheet: traits with their rolls, Evasion, armor score and Armor Slots, damage thresholds, Hit Points, Stress, Hope, experiences, attacks, rests, the death move and conditions; features grouped like the Daggerheart sheet; the loadout and the vault; inventory and biography. Every roll is the Daggerheart duality roll with Hope and Fear, and items are used the Daggerheart way. **Customize sheet** works on the Daggerheart sheets too. See [Daggerheart](/systems/daggerheart).

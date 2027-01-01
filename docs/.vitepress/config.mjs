@@ -21,7 +21,10 @@ const sidebarPt = [
   },
   {
     text: "Personalizar a ficha do sistema",
-    items: [{ text: "Personalizar ficha", link: "/pt/guia/personalizar-a-ficha" }]
+    items: [
+      { text: "Personalizar ficha", link: "/pt/guia/personalizar-a-ficha" },
+      { text: "Adicionar elementos", link: "/pt/guia/adicionar-elementos" }
+    ]
   },
   {
     text: "Ficha Livre",
@@ -74,7 +77,10 @@ const sidebarEn = [
   },
   {
     text: "Customize the system's sheet",
-    items: [{ text: "Customize sheet", link: "/guide/customize-sheet" }]
+    items: [
+      { text: "Customize sheet", link: "/guide/customize-sheet" },
+      { text: "Add elements", link: "/guide/add-elements" }
+    ]
   },
   {
     text: "Freeform Sheet",

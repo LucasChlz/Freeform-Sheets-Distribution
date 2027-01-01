@@ -9,6 +9,7 @@ O Sheet Tailor é gratuito e funciona no Foundry VTT 13 e 14.
 | Foundry VTT | 13.351 | 14.369 |
 | D&D 5e | 5.3.3 | 6.0.6 |
 | Pathfinder 2e | 7.12.2 | 8.6.0 |
+| Daggerheart | 1.9.14 | 2.10.11 |
 | FateX | 1.5.4 | 1.5.4 |
 
 Qualquer outro sistema também funciona: os campos são ligados pelo caminho dos dados do personagem. Veja [Outros sistemas](/pt/sistemas/outros).

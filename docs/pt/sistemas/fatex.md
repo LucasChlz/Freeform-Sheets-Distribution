@@ -12,6 +12,12 @@ O Sheet Tailor tem suporte dedicado ao **FateX** (Fate Extended), verificado com
 
 O botão **Personalizar ficha** fica no topo da janela da ficha do FateX. Veja [Personalizar ficha](/pt/guia/personalizar-a-ficha).
 
+### Adicionar elementos
+
+Você também pode adicionar valores, barras, caixas de anotações e rolagens na ficha do FateX, com o visual dela. Veja o [passo a passo](/pt/guia/adicionar-elementos#fatex).
+
+![A ficha do FateX com Sanidade entre as perícias, Sorte no cabeçalho e uma caixa de Anotações da sessão](/img/pt/add-fatex-result.webp)
+
 ## A Ficha Livre do FateX
 
 A ficha gerada tem tudo o que a ficha do FateX tem, pronto para ser arrastado para cima da sua arte:

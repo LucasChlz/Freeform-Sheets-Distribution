@@ -12,6 +12,12 @@ O Sheet Tailor tem suporte dedicado ao sistema **D&D Fifth Edition** (dnd5e), pa
 
 Na ficha do dnd5e, **Personalizar ficha** fica no menu do topo da janela, no botão de três pontos. O resto funciona como em [Personalizar ficha](/pt/guia/personalizar-a-ficha), nas fichas de personagem e de NPC.
 
+### Adicionar elementos
+
+Você também pode adicionar valores, barras, caixas de anotações e rolagens na ficha do D&D 5e, com o visual dela. Veja o [passo a passo](/pt/guia/adicionar-elementos#d-d-5e).
+
+![A ficha do D&D 5e com Sanidade junto dos atributos, uma barra de Sorte e uma caixa de Anotações da sessão](/img/pt/add-dnd5e-result.webp)
+
 ## A Ficha Livre do D&D 5e
 
 A ficha gerada segue as abas da ficha do dnd5e, e a própria ficha do dnd5e fica na última aba.

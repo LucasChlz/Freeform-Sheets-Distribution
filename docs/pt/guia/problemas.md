@@ -43,6 +43,10 @@ Alguns blocos são posicionados pela própria ficha em relação a um bloco maio
 - **O personagem trocou de ficha?** A personalização vale só para a ficha em que foi feita. Volte para ela e a personalização reaparece.
 - **O sistema foi atualizado?** Algumas partes da ficha podem ter mudado. Abra o personalizador e veja em **Mudanças** os blocos com a corrente quebrada.
 
+## Um elemento adicionado não aparece na ficha
+
+O bloco que ele copia, ou ao lado do qual ele está, pode não estar na ficha agora: um item que sumiu, ou uma parte que o sistema não mostra mais. Nada foi perdido. Abra o personalizador, selecione o elemento em **Elementos adicionados** e escolha outro bloco em **Copiado de**. Veja [Adicionar elementos](/pt/guia/adicionar-elementos#bom-saber).
+
 ## A ficha está pesada ou lenta
 
 Artes e vídeos muito grandes pesam para todos que abrem a ficha. Use arquivos menores, prefira WebM a GIF e feche as fichas animadas que não está usando. Veja [Fichas animadas](/pt/guia/fichas-animadas#desempenho).

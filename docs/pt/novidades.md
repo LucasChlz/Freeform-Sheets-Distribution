@@ -1,5 +1,12 @@
 # Versões
 
+## 0.8.0
+
+- **Adicionar elementos na ficha do sistema.** Em **Personalizar ficha**, **Adicionar elemento** copia um bloco da ficha, com o visual dele, para onde você quiser, em qualquer aba. Escolha o que cada parte da cópia mostra: um texto, um valor para preencher, uma caixa de marcar, uma barra que enche ou nada. Ela também pode fazer uma rolagem do sistema, rolar uma fórmula ou usar um item ao ser clicada. Nada da ficha do sistema é substituído, e o visual é lido da própria ficha, então acompanha as atualizações do sistema. Testado no D&D 5e, no Pathfinder 2e, no Daggerheart e no FateX, no Foundry 13 e no 14. Veja [Adicionar elementos](/pt/guia/adicionar-elementos), com um passo a passo para cada sistema.
+- Os elementos adicionados vão junto nos modelos para a mesa e nas personalizações exportadas.
+- **Personalizar ficha:** na ficha do D&D 5e, clicar numa barra seleciona a barra, e não mais os testes contra a morte fechados atrás dela.
+- **Personalizar ficha:** o painel continua ao alcance quando a ficha ocupa a tela inteira.
+
 ## 0.7.0
 
 - **Suporte ao Daggerheart** (o sistema da Foundryborne, 2.x no Foundry 14 e 1.9 no Foundry 13), para personagens, adversários e companheiros. A Ficha Livre já vem completa, com as abas da ficha do Daggerheart: atributos com as rolagens, Evasão, valor e espaços de armadura, limiares de dano, Pontos de Vida, Estresse, Esperança, experiências, ataques, descansos, o movimento de morte e as condições; habilidades agrupadas como na ficha do Daggerheart; as cartas em uso e o cofre; inventário e biografia. Toda rolagem é a rolagem de dualidade do Daggerheart, com Esperança e Medo, e os itens são usados do jeito do Daggerheart. O **Personalizar ficha** também funciona nas fichas do Daggerheart. Veja [Daggerheart](/pt/sistemas/daggerheart).

@@ -14,13 +14,14 @@ https://github.com/LucasChlz/Freeform-Sheets-Distribution/releases/latest/downlo
 
 Already installed as Freeform Sheets? Just update it: the module id is still `freeform-sheets`, so layouts and customizations are kept.
 
-Works on Foundry VTT v13 and v14 (verified 13.351 and 14.369). D&D 5e (dnd5e 5.3 on v13, 6.0 on v14), Pathfinder 2e (7.12 on v13, 8.6 on v14) and FateX (1.5.4) have dedicated support; any other system works through data-path binding.
+Works on Foundry VTT v13 and v14 (verified 13.351 and 14.369). D&D 5e (dnd5e 5.3 on v13, 6.0 on v14), Pathfinder 2e (7.12 on v13, 8.6 on v14), Daggerheart (1.9 on v13, 2.10 on v14) and FateX (1.5.4) have dedicated support; any other system works through data-path binding.
 
 Release assets contain only the Foundry runtime (`scripts`, `styles`, `lang`), the example layouts with their artwork, `module.json` and `LICENSE`. Development files, tests and internal documentation are not included.
 
 ## Features
 
 - **Customize the sheet you already use.** Click **Customize sheet** on the D&D 5e, Pathfinder 2e, Daggerheart, FateX or any other system sheet, drag its blocks where you want them, resize or hide them, and put an image, GIF or video behind it. It stays the system's own sheet, so rolls, fields and drag and drop keep working. The GM can save a customization as a template for every player.
+- **Add elements to the system's sheet.** Copy a block of the sheet, with its look, and choose what the copy shows: a value the system does not have, a bar, a box for notes, a checkbox or a roll. Step by step for D&D 5e, Pathfinder 2e, Daggerheart and FateX in the [documentation](https://sheet-tailor.lontrathewizard.workers.dev/guide/add-elements).
 - **Or design a sheet from scratch** on your own artwork: place every field, box track, roll button, portrait and item list exactly where you drew it.
 - **One layout for the whole table.** The GM saves a layout as a template of the world; each player applies it to their own sheet and keeps their own artwork, with the elements resized to it.
 - **Complete from the first click.** A freeform sheet starts with everything the system sheet has, split into pages like its tabs, and the system's own sheet is the last tab of the same window.

@@ -12,6 +12,12 @@ Sheet Tailor has dedicated support for **FateX** (Fate Extended), verified with 
 
 The **Customize sheet** button is at the top of the FateX sheet window. See [Customize sheet](/guide/customize-sheet).
 
+### Add elements
+
+You can also add values, bars, note boxes and rolls to the FateX sheet, with its own look. See the [step by step](/guide/add-elements#fatex).
+
+![The FateX sheet with Sanity among the skills, Luck in the header and a Session notes box](/img/en/add-fatex-result.webp)
+
 ## The FateX Freeform Sheet
 
 The generated sheet has everything the FateX sheet has, ready to be dragged onto your art:

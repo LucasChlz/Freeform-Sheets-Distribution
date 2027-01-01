@@ -12,6 +12,12 @@ Sheet Tailor has dedicated support for the **D&D Fifth Edition** system (dnd5e),
 
 On the dnd5e sheet, **Customize sheet** is in the menu at the top of the window, behind the three-dot button. Everything else works as in [Customize sheet](/guide/customize-sheet), on character and NPC sheets.
 
+### Add elements
+
+You can also add values, bars, note boxes and rolls to the D&D 5e sheet, with its own look. See the [step by step](/guide/add-elements#d-d-5e).
+
+![The D&D 5e sheet with Sanity next to the abilities, a Luck bar and a Session notes box](/img/en/add-dnd5e-result.webp)
+
 ## The D&D 5e Freeform Sheet
 
 The generated sheet follows the tabs of the dnd5e sheet, and the dnd5e sheet itself is the last tab.

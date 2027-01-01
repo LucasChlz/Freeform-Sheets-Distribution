@@ -8,6 +8,12 @@ Sheet Tailor has dedicated support for **Daggerheart** (the Foundryborne system)
 
 On the Daggerheart sheet, **Customize sheet** is in the menu at the top of the window, behind the three-dot button. Everything else works as in [Customize sheet](/guide/customize-sheet), on character, adversary and companion sheets.
 
+### Add elements
+
+You can also add values, bars, note boxes and rolls to the Daggerheart sheet, with its own look. See the [step by step](/guide/add-elements#daggerheart).
+
+![The Daggerheart sheet with Sanity next to the traits and a Luck box](/img/en/add-daggerheart-result.webp)
+
 ## The Daggerheart Freeform Sheet
 
 The generated character sheet follows the tabs of the Daggerheart sheet, and the Daggerheart sheet itself is the last tab.

@@ -8,6 +8,12 @@ O Sheet Tailor tem suporte dedicado ao **Daggerheart** (o sistema da Foundryborn
 
 Na ficha do Daggerheart, **Personalizar ficha** fica no menu do topo da janela, no botão de três pontos. O resto funciona como em [Personalizar ficha](/pt/guia/personalizar-a-ficha), nas fichas de personagem, adversário e companheiro.
 
+### Adicionar elementos
+
+Você também pode adicionar valores, barras, caixas de anotações e rolagens na ficha do Daggerheart, com o visual dela. Veja o [passo a passo](/pt/guia/adicionar-elementos#daggerheart).
+
+![A ficha do Daggerheart com Sanidade junto dos atributos e uma caixa de Sorte](/img/pt/add-daggerheart-result.webp)
+
 ## A Ficha Livre do Daggerheart
 
 A ficha gerada do personagem segue as abas da ficha do Daggerheart, e a própria ficha do Daggerheart fica na última aba.

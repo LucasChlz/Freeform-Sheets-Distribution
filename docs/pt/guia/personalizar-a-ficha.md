@@ -4,12 +4,12 @@ aiPortrait: true
 
 # Personalizar a ficha do sistema
 
-Com **Personalizar ficha** (*Customize sheet*) você mexe na própria ficha do sistema: muda os blocos de lugar e de tamanho, esconde o que não usa, troca cores e põe uma imagem, GIF ou vídeo por trás. Como continua sendo a ficha do sistema, tudo segue funcionando do mesmo jeito: rolagens, campos, arrastar itens e as atualizações do sistema.
+Com **Personalizar ficha** (*Customize sheet*) você mexe na própria ficha do sistema: muda os blocos de lugar e de tamanho, esconde o que não usa, troca cores, [adiciona elementos seus](/pt/guia/adicionar-elementos) e põe uma imagem, GIF ou vídeo por trás. Como continua sendo a ficha do sistema, tudo segue funcionando do mesmo jeito: rolagens, campos, arrastar itens e as atualizações do sistema.
 
 ![A ficha do D&D 5e sendo personalizada: um bloco é arrastado e uma arte aparece por trás](/media/01-customize-dnd5e.gif)
 
 ::: info Como funciona por baixo
-O módulo não altera nem copia a ficha do sistema. Uma personalização é só um conjunto de ajustes visuais aplicados àquela janela, mais uma camada de arte por trás dela. Ela fica guardada no personagem e aparece para todos que abrem a ficha dele.
+O módulo não altera nem substitui a ficha do sistema. Uma personalização é um conjunto de ajustes visuais aplicados àquela janela, mais uma camada de arte por trás dela e os elementos que você adiciona. Ela fica guardada no personagem e aparece para todos que abrem a ficha dele.
 :::
 
 ## Abrir o personalizador
@@ -27,7 +27,7 @@ No topo ficam **Salvar personalização**, desfazer, refazer e o botão de fecha
 - **Selecionar e mover:** os cliques na ficha selecionam blocos. Nada é rolado nem editado sem querer.
 - **Usar a ficha:** os cliques passam para a ficha, por exemplo para abrir outra aba dela e personalizá-la também.
 
-O painel tem as seções **Bloco selecionado**, **Arte**, **Mudanças**, **Modelos e compartilhamento** e **Teclado e mouse**. No fim ficam os botões **Documentação** e **Discord**.
+O painel tem as seções **Elementos adicionados**, **Bloco selecionado**, **Arte**, **Mudanças**, **Modelos e compartilhamento** e **Teclado e mouse**. No fim ficam os botões **Documentação** e **Discord**.
 
 ![A ficha do FateX com o personalizador aberto ao lado: o bloco de aspectos está selecionado e uma arte de pergaminho aparece por trás](/img/pt/personalizador.png)
 
@@ -79,6 +79,14 @@ Em **Estilo**:
 
 - **Fundo:** **Como a ficha deixa**, **Transparente (mostra a arte)** ou **Uma cor**. Com **Uma cor**, aparece o campo **Cor do fundo**.
 - **Cor do texto:** vale para o bloco e para tudo dentro dele, porque as fichas costumam colorir cada rótulo separadamente.
+
+## Adicionar elementos seus
+
+Com **Adicionar elemento** você copia um bloco da ficha, com o visual dele, e escolhe o que a cópia mostra: um valor que o sistema não tem, uma barra, uma caixa de anotações ou uma rolagem.
+
+![A ficha do D&D 5e com Sanidade, Sorte e Anotações da sessão](/img/pt/add-dnd5e-result.webp)
+
+O passo a passo, com imagens do D&D 5e, do Pathfinder 2e, do Daggerheart e do FateX, está em [Adicionar elementos](/pt/guia/adicionar-elementos).
 
 ## Arte atrás da ficha
 
@@ -133,10 +141,11 @@ Na seção **Modelos e compartilhamento**:
 | Atalho | O que faz |
 | --- | --- |
 | Clique | Seleciona o bloco |
-| Arrastar | Move o bloco; a alça do canto muda o tamanho |
+| Arrastar | Move o bloco; a alça do canto muda o tamanho. Um elemento adicionado vai para outro lugar da ficha |
 | <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> | Move 1 pixel; com <kbd>Shift</kbd>, 10 pixels |
 | <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd> | Desfaz / refaz |
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | Salva |
+| <kbd>Delete</kbd> | Remove o elemento adicionado que está selecionado |
 | <kbd>Esc</kbd> | Tira a seleção |
 | Roda do mouse | Rola a ficha |
 

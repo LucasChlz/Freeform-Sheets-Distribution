@@ -43,6 +43,10 @@ Some blocks are positioned by the sheet itself relative to a bigger block. When 
 - **Did the character switch sheets?** The customization only applies to the sheet it was made on. Switch back to it and the customization comes back.
 - **Was the system updated?** Some parts of the sheet may have changed. Open the customizer and check **Changes** for blocks with the broken chain.
 
+## An added element does not show on the sheet
+
+The block it copies, or that you put it next to, may not be on the sheet now: an item that is gone, or a part the system no longer shows. Nothing was lost. Open the customizer, select the element in **Added elements** and choose another block in **Copied from**. See [Add elements](/guide/add-elements#good-to-know).
+
 ## The sheet is heavy or slow
 
 Very large artwork and videos weigh on everyone who opens the sheet. Use smaller files, prefer WebM to GIF and close the animated sheets you are not using. See [Animated sheets](/guide/animated-sheets#performance).

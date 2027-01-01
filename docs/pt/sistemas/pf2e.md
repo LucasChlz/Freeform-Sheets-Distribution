@@ -14,6 +14,12 @@ O botão **Personalizar ficha** fica no topo da janela da ficha do PF2e. A barra
 
 ![Uma ficha do Pathfinder 2e personalizada, com arte por trás e painéis transparentes](/media/02-customized-pf2e.webp)
 
+### Adicionar elementos
+
+Você também pode adicionar valores, barras, caixas de anotações e rolagens na ficha do Pathfinder 2e, com o visual dela. Veja o [passo a passo](/pt/guia/adicionar-elementos#pathfinder-2e).
+
+![A ficha do Pathfinder 2e com Sanidade junto dos atributos, Sorte na barra lateral e Anotações da sessão](/img/pt/add-pf2e-result.webp)
+
 ## A Ficha Livre do Pathfinder 2e
 
 A ficha gerada segue as abas da ficha do PF2e, e a própria ficha do PF2e fica na última aba.

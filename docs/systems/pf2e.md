@@ -14,6 +14,12 @@ The **Customize sheet** button is at the top of the PF2e sheet window. The PF2e 
 
 ![A customized Pathfinder 2e sheet, with artwork behind it and see-through panels](/media/02-customized-pf2e.webp)
 
+### Add elements
+
+You can also add values, bars, note boxes and rolls to the Pathfinder 2e sheet, with its own look. See the [step by step](/guide/add-elements#pathfinder-2e).
+
+![The Pathfinder 2e sheet with Sanity next to the attributes, Luck in the sidebar and a Session notes section](/img/en/add-pf2e-result.webp)
+
 ## The Pathfinder 2e Freeform Sheet
 
 The generated sheet follows the tabs of the PF2e sheet, and the PF2e sheet itself is the last tab.

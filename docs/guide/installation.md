@@ -9,6 +9,7 @@ Sheet Tailor is free and works on Foundry VTT 13 and 14.
 | Foundry VTT | 13.351 | 14.369 |
 | D&D 5e | 5.3.3 | 6.0.6 |
 | Pathfinder 2e | 7.12.2 | 8.6.0 |
+| Daggerheart | 1.9.14 | 2.10.11 |
 | FateX | 1.5.4 | 1.5.4 |
 
 Any other system works too: fields are linked through the character's data path. See [Other systems](/systems/other).
