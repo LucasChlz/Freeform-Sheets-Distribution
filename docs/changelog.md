@@ -1,5 +1,14 @@
 # Versions
 
+## 0.9.0
+
+- **One look for the whole table.** In **Customize sheet** and in the layout editor, **Where it applies** lets the GM save a look for every sheet of a kind. They all open like that, the ones created later too, and open sheets change right away. A character with a look of its own keeps it. See [One look for the whole table](/guide/table-look).
+- **See the original sheet**, in the menu of the system's sheet, shows it without the customization, only on the screen of whoever clicked.
+- **Open them all as a Freeform Sheet** makes the Freeform Sheet the default sheet of a kind.
+- **The artwork goes inside the exported file**, for layouts and customizations, and is added to the world of whoever imports it. See [The artwork goes along](/guide/sharing#the-artwork-goes-along).
+- **Print or save as PDF**, in the menu of the Freeform Sheet: every page with its artwork, and lists and texts that scroll on screen printed whole at the end. See [Print or save as PDF](/guide/print).
+- **Customize sheet:** a hidden block can close the space it leaves.
+
 ## 0.8.1
 
 Fixes for the elements you add to the system's own sheet, found while testing them with Tidy 5e Sheets.

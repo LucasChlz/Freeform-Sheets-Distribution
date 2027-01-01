@@ -28,7 +28,7 @@ Items are recognized by **type and name**. If the character who received the lay
 
 - The artwork must be somewhere everyone can reach: inside Foundry's data folder, or at a public internet address.
 - Files on your own computer, outside Foundry, only show for you.
-- If you shared a layout, remember that **the artwork is not inside the file**. See [Sharing and examples](/guide/sharing).
+- A layout exported before version 0.9.0 has no artwork inside. Export it again with the current version, or send the images too. See [Sharing and examples](/guide/sharing#the-artwork-goes-along).
 
 ## I cannot select a part of the sheet in the customizer
 
@@ -46,6 +46,14 @@ Some blocks are positioned by the sheet itself relative to a bigger block. When 
 ## An added element does not show on the sheet
 
 The block it copies, or that you put it next to, may not be on the sheet now: an item that is gone, or a part the system no longer shows. Nothing was lost. Open the customizer, select the element in **Added elements** and choose another block in **Copied from**. See [Add elements](/guide/add-elements#good-to-know).
+
+## The GM's look hid something I need
+
+Open the menu of the sheet's window and click **See the original sheet**. It only changes your screen. See [One look for the whole table](/guide/table-look#see-the-original-sheet).
+
+## Can I save the sheet as a PDF?
+
+Yes, the Freeform Sheet: **Print or save as PDF**, in the menu of the window. See [Print or save as PDF](/guide/print).
 
 ## The sheet is heavy or slow
 

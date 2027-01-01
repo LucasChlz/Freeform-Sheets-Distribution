@@ -25,11 +25,23 @@ The browser downloads a file named `character-name-sheet-layout.json`.
 
 Elements linked to items look for an item **with the same type and the same name** on the character that receives the layout. If some are not found, the module tells you how many elements were left without an item; they get the broken chain badge in the editor, and you can add the item to the character or link the element to another one.
 
-::: warning The artwork is not inside the file
-The JSON stores the path or address of the background images, not the images. To pass a layout on to someone, send the artwork too and ask them to put the files at the same path in their Foundry. If the artwork is at an internet address, the layout works right away.
+### The artwork goes along
+
+Since version 0.9.0, the file carries the layout **and its artwork**. When someone imports it, the images are added to their world, in the `sheet-tailor` folder, and the layout already points to them. Images that are already in the world are not sent again.
+
+- Whoever imports needs the **Upload Files** permission to add images. A player without it can import what the GM has already imported, with the artwork.
+- The file takes WebP, PNG, JPEG, GIF, AVIF, WebM and MP4, up to 60 files and 64 MB. SVG stays out. If something stays out, the module tells you how many images.
+- Images at an internet address and Foundry's own icons stay as addresses.
+
+Files exported by an earlier version have no artwork inside: send the images too. Versions before 0.9.0 open the new files, without the artwork.
+
+::: warning Only share artwork you may share
+The image itself goes inside the file. Check that its license lets you pass it on.
 :::
 
 ## One layout for several characters
+
+If everyone uses the same layout **and the same artwork**, the GM saves it once for the whole table: see [One look for the whole table](/guide/table-look).
 
 When every character at the table uses the same layout, each on their own artwork, there is no need to place the elements sheet by sheet:
 
@@ -51,6 +63,8 @@ Customizations of the system sheet work the same way, in the customizer panel, *
 
 - **Export customization** downloads a JSON;
 - **Import customization…** loads a JSON; save to keep it.
+
+The artwork goes inside the file here too, as in [a layout](#the-artwork-goes-along).
 
 Inside the same world, the easiest way is **templates**: the GM saves a customization as a template and each player applies it to their own sheet. See [Templates and sharing](/guide/customize-sheet#templates-and-sharing).
 

@@ -53,11 +53,16 @@ The last tab is the system's own sheet, whole and working as always, inside the 
 The three-dot menu at the top of the window has:
 
 - **Open the system sheet**: goes to the **Standard Sheet** tab. If that tab is off, it opens the system sheet in a separate window.
-- **Export layout**: saves the layout to a JSON file. See [Sharing and examples](/guide/sharing).
+- **Print or save as PDF**: prints every page of the sheet, with the artwork. See [Print or save as PDF](/guide/print).
+- **Export layout**: saves the layout and its artwork to a JSON file. See [Sharing and examples](/guide/sharing).
 
 ## Edit the layout
 
 The ruler and pencil button, **Edit layout**, is at the top of the window, next to the close button. It only shows for those who can edit that character's layout. What you can do with it is in [The layout editor](/guide/layout-editor).
+
+## The same sheet for everyone
+
+The GM can save a layout for every character of a kind, and make all of them open as a Freeform Sheet. See [One look for the whole table](/guide/table-look).
 
 ## Where the layout is stored
 

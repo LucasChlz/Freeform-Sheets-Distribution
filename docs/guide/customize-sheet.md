@@ -27,7 +27,7 @@ At the top are **Save customization**, undo, redo and the close button. Just bel
 - **Select and move:** clicks on the sheet select blocks. Nothing is rolled or edited by accident.
 - **Use the sheet:** clicks go through to the sheet, for example to open another tab of it and customize that one too.
 
-The panel has the sections **Added elements**, **Selected block**, **Artwork**, **Changes**, **Templates and sharing** and **Keyboard and mouse**. At the bottom are the **Documentation** and **Discord** buttons.
+The panel has the sections **Where it applies** (for the GM, and for whoever opens a sheet when the table has a look), **Added elements**, **Selected block**, **Artwork**, **Changes**, **Templates and sharing** and **Keyboard and mouse**. At the bottom are the **Documentation** and **Discord** buttons.
 
 ![The FateX sheet with the customizer open next to it: the aspects block is selected and a parchment artwork shows behind it](/img/en/personalizador.png)
 
@@ -60,6 +60,7 @@ Just below:
 
 - **In front of the rest:** puts the block over its neighbours.
 - **Hidden:** hides the block, but its space stays reserved, so the other blocks don't jump around.
+- **Close the space it leaves:** shows once the block is hidden. The blocks after it move up and take its place.
 
 ::: warning Moving only changes the drawing
 The block's original space stays taken on the sheet. To take the block out of its place for good, use **Place freely**, just below.
@@ -126,6 +127,10 @@ Click **Save customization** or press <kbd>Ctrl</kbd>+<kbd>S</kbd>. If you close
 
 The customization applies to the sheet it was made on. If the character switches to another sheet, it stops showing, and it comes back when the character goes back to the original sheet.
 
+## For one character or for everyone
+
+The GM can save a customization for every sheet of a kind at once, in **Where it applies**. See [One look for the whole table](/guide/table-look).
+
 ## Templates and sharing
 
 In the **Templates and sharing** section:
@@ -133,7 +138,7 @@ In the **Templates and sharing** section:
 - **Save as a template for everyone** (GM only): keeps the customization as a named template, available to the whole table.
 - **Template** and **Apply to this sheet**: any owner applies a template to their own sheet. The template is copied, so changing or deleting it later does not change the sheets that already used it.
 - **Delete template** (GM only).
-- **Export customization** and **Import customization…**: save and load the customization in a JSON file, to take it to another world or hand it to someone. A Freeform Sheet layout (from **Export layout**) is not a customization: imported here, it offers to switch the character to the Freeform Sheet with that layout.
+- **Export customization** and **Import customization…**: save and load the customization in a JSON file, with its artwork inside, to take it to another world or hand it to someone. A Freeform Sheet layout (from **Export layout**) is not a customization: imported here, it offers to switch the character to the Freeform Sheet with that layout.
 - **Remove every customization**: the sheet goes back to exactly how the system draws it. You can still undo before saving.
 
 ## Keyboard and mouse

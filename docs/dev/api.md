@@ -42,6 +42,10 @@ The API is available from Foundry's `init` hook on. To use it as soon as it is r
 | Custom values | `actor.flags["freeform-sheets"].data` |
 | Customization templates | world setting `freeform-sheets.skinTemplates` |
 | Layout templates | world setting `freeform-sheets.layoutTemplates` |
+| Look of the table, system sheets | world setting `freeform-sheets.tableLooks` |
+| Look of the table, Freeform Sheets | world setting `freeform-sheets.tableLayouts` |
+
+`getLayout` and `getSkin` return what is saved on the character, and `null` for one that follows the look of the table.
 
 Prefer the API to touching these flags directly: the API normalizes the data and fires the hooks.
 

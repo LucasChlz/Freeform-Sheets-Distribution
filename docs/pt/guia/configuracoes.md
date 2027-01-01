@@ -19,6 +19,8 @@ As configurações ficam em **Game Settings** → **Configure Settings** → **S
 | Ver o layout e a personalização | Todos que podem abrir a ficha do personagem |
 | Digitar, marcar e rolar na ficha | Quem pode editar o personagem (o dono e o Mestre) |
 | Editar o layout e personalizar a ficha | Donos e Mestre; só o Mestre, com **Somente Mestres** |
+| Dar um visual a todas as fichas de um tipo | Só o Mestre |
+| Ver a ficha original do sistema, na própria tela | Todos que podem abrir a ficha do personagem |
 | Salvar modelos de personalização para a mesa | Só o Mestre |
 | Aplicar um modelo de personalização | Qualquer dono, na ficha do próprio personagem |
 | Escolher a Ficha Livre para um personagem | Quem pode configurar a ficha daquele personagem; para virar a ficha padrão de um tipo, o Mestre |
@@ -36,7 +38,10 @@ Sem essas permissões, o jogador ainda pode colar o endereço (URL) de uma image
 | Layout da Ficha Livre | No personagem |
 | Personalização da ficha do sistema | No personagem |
 | Valores personalizados | No personagem |
+| Visual da mesa toda | No mundo |
 | Modelos de personalização | No mundo |
+| Arte que veio num arquivo importado | Na pasta do mundo, em `sheet-tailor` |
+| Escolha de ver a ficha original | No navegador de cada pessoa |
 | Aba aberta da Ficha Livre | No navegador de cada pessoa |
 
 Como quase tudo fica no personagem, duplicar, exportar ou guardar o personagem num compêndio leva o layout junto.

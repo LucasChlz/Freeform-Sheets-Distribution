@@ -25,11 +25,23 @@ O navegador baixa um arquivo chamado `nome-do-personagem-sheet-layout.json`.
 
 Os elementos ligados a itens procuram, no personagem que recebe o layout, um item **com o mesmo tipo e o mesmo nome**. Se algum não for encontrado, o módulo avisa quantos elementos ficaram sem item; eles ganham o selo de corrente quebrada no editor, e você pode adicionar o item ao personagem ou ligar o elemento a outro.
 
-::: warning A arte não vai dentro do arquivo
-O JSON guarda o caminho ou o endereço das imagens de fundo, não as imagens. Para passar um layout para outra pessoa, mande também a arte e peça para ela colocar os arquivos no mesmo caminho dentro do Foundry dela. Se a arte estiver num endereço da internet, o layout já funciona direto.
+### A arte vai junto
+
+Desde a versão 0.9.0, o arquivo leva o layout **e a arte dele**. Quando alguém importa, as imagens entram no mundo dessa pessoa, na pasta `sheet-tailor`, e o layout já aponta para elas. Imagens que já estão no mundo não são enviadas de novo.
+
+- Quem importa precisa da permissão **Upload Files** para as imagens entrarem. Um jogador sem ela consegue importar, com a arte, o que o Mestre já importou.
+- O arquivo leva WebP, PNG, JPEG, GIF, AVIF, WebM e MP4, até 60 arquivos e 64 MB. SVG fica de fora. Se algo ficar de fora, o módulo avisa quantas imagens foram.
+- Imagens num endereço da internet e os ícones do próprio Foundry continuam como endereço.
+
+Arquivos exportados por uma versão anterior não têm a arte dentro: mande as imagens também. Versões antes da 0.9.0 abrem os arquivos novos, sem a arte.
+
+::: warning Só compartilhe arte que você pode compartilhar
+A imagem em si vai dentro do arquivo. Confira se a licença dela deixa você passar adiante.
 :::
 
 ## Um layout para vários personagens
+
+Se todos usam o mesmo layout **e a mesma arte**, o Mestre salva uma vez para a mesa toda: veja [Um visual para a mesa toda](/pt/guia/visual-da-mesa).
 
 Quando todos os personagens da mesa usam o mesmo layout, cada um com a sua arte, não é preciso posicionar os elementos ficha por ficha:
 
@@ -51,6 +63,8 @@ As personalizações da ficha do sistema funcionam do mesmo jeito, no painel do 
 
 - **Exportar personalização** baixa um JSON;
 - **Importar personalização…** carrega um JSON; salve para manter.
+
+A arte também vai dentro do arquivo, como num [layout](#a-arte-vai-junto).
 
 Dentro do mesmo mundo, o caminho mais fácil são os **modelos**: o Mestre salva uma personalização como modelo e cada jogador aplica na própria ficha. Veja [Modelos e compartilhamento](/pt/guia/personalizar-a-ficha#modelos-e-compartilhamento).
 

@@ -56,4 +56,4 @@ Clicar numa perícia rola do jeito do FateX e posta o cartão normal do FateX no
 
 ## Exemplo incluído
 
-O módulo traz uma ficha de exemplo do FateX desenhada à mão: veja [Compartilhar e exemplos](/pt/guia/compartilhar#exemplos-incluidos).
+O módulo traz uma ficha de exemplo do FateX desenhada à mão: veja [Compartilhar e exemplos](/pt/guia/compartilhar#exemplo-incluido).

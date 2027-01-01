@@ -28,7 +28,7 @@ Os itens são reconhecidos pelo **tipo e pelo nome**. Se o personagem que recebe
 
 - A arte precisa estar num lugar que todos acessam: dentro da pasta de dados do Foundry, ou num endereço público da internet.
 - Arquivos no seu computador, fora do Foundry, só aparecem para você.
-- Se você compartilhou um layout, lembre que **a arte não vai dentro do arquivo**. Veja [Compartilhar e exemplos](/pt/guia/compartilhar).
+- Um layout exportado antes da versão 0.9.0 não tem a arte dentro. Exporte de novo com a versão atual ou mande as imagens também. Veja [Compartilhar e exemplos](/pt/guia/compartilhar#a-arte-vai-junto).
 
 ## Não consigo selecionar uma parte da ficha no personalizador
 
@@ -46,6 +46,14 @@ Alguns blocos são posicionados pela própria ficha em relação a um bloco maio
 ## Um elemento adicionado não aparece na ficha
 
 O bloco que ele copia, ou ao lado do qual ele está, pode não estar na ficha agora: um item que sumiu, ou uma parte que o sistema não mostra mais. Nada foi perdido. Abra o personalizador, selecione o elemento em **Elementos adicionados** e escolha outro bloco em **Copiado de**. Veja [Adicionar elementos](/pt/guia/adicionar-elementos#bom-saber).
+
+## O visual do Mestre escondeu algo de que eu preciso
+
+Abra o menu da janela da ficha e clique em **Ver a ficha original**. Só muda a sua tela. Veja [Um visual para a mesa toda](/pt/guia/visual-da-mesa#ver-a-ficha-original).
+
+## Dá para salvar a ficha em PDF?
+
+Dá, a Ficha Livre: **Imprimir ou salvar em PDF**, no menu da janela. Veja [Imprimir ou salvar em PDF](/pt/guia/imprimir).
 
 ## A ficha está pesada ou lenta
 

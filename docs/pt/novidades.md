@@ -1,5 +1,14 @@
 # Versões
 
+## 0.9.0
+
+- **Um visual para a mesa toda.** No **Personalizar ficha** e no editor de layout, **Onde vale** deixa o Mestre salvar um visual para todas as fichas de um tipo. Todas abrem assim, inclusive as criadas depois, e as fichas abertas mudam na hora. Quem tem visual próprio continua com ele. Veja [Um visual para a mesa toda](/pt/guia/visual-da-mesa).
+- **Ver a ficha original**, no menu da ficha do sistema, mostra a ficha sem a personalização, só na tela de quem clicou.
+- **Abrir todas como Ficha Livre** faz da Ficha Livre a ficha padrão de um tipo.
+- **A arte vai dentro do arquivo exportado**, nos layouts e nas personalizações, e entra no mundo de quem importa. Veja [A arte vai junto](/pt/guia/compartilhar#a-arte-vai-junto).
+- **Imprimir ou salvar em PDF**, no menu da Ficha Livre: todas as páginas com a arte, e as listas e textos que rolam na tela saem inteiros no fim. Veja [Imprimir ou salvar em PDF](/pt/guia/imprimir).
+- **Personalizar ficha:** um bloco escondido pode fechar o espaço que deixa.
+
 ## 0.8.1
 
 Correções nos elementos que você adiciona na ficha do sistema, encontradas ao testar com o Tidy 5e Sheets.

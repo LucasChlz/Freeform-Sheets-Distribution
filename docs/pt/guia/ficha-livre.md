@@ -53,11 +53,16 @@ A última aba é a ficha do próprio sistema, inteira e funcionando como sempre,
 No menu de três pontos do topo da janela ficam:
 
 - **Abrir a ficha do sistema** (*Open the system sheet*): vai para a aba **Ficha padrão**. Se ela estiver desligada, abre a ficha do sistema numa janela separada.
-- **Exportar layout** (*Export layout*): salva o layout num arquivo JSON. Veja [Compartilhar e exemplos](/pt/guia/compartilhar).
+- **Imprimir ou salvar em PDF** (*Print or save as PDF*): imprime todas as páginas da ficha, com a arte. Veja [Imprimir ou salvar em PDF](/pt/guia/imprimir).
+- **Exportar layout** (*Export layout*): salva o layout e a arte dele num arquivo JSON. Veja [Compartilhar e exemplos](/pt/guia/compartilhar).
 
 ## Editar o layout
 
 O botão de régua e lápis, **Editar layout** (*Edit layout*), fica no topo da janela, ao lado do botão de fechar. Ele só aparece para quem pode editar o layout daquele personagem. O que dá para fazer com ele está em [O editor de layout](/pt/guia/editor-de-layout).
+
+## A mesma ficha para todos
+
+O Mestre pode salvar um layout para todos os personagens de um tipo e fazer todos abrirem como Ficha Livre. Veja [Um visual para a mesa toda](/pt/guia/visual-da-mesa).
 
 ## Onde o layout fica guardado
 

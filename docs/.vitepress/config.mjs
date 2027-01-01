@@ -26,6 +26,7 @@ const sidebarPt = [
       { text: "Adicionar elementos", link: "/pt/guia/adicionar-elementos" }
     ]
   },
+  { text: "Um visual para a mesa toda", link: "/pt/guia/visual-da-mesa" },
   {
     text: "Ficha Livre",
     items: [
@@ -33,7 +34,8 @@ const sidebarPt = [
       { text: "O editor de layout", link: "/pt/guia/editor-de-layout" },
       { text: "Páginas e fundos", link: "/pt/guia/paginas-e-fundos" },
       { text: "Elementos", link: "/pt/guia/elementos" },
-      { text: "Vínculos com os dados", link: "/pt/guia/vinculos" }
+      { text: "Vínculos com os dados", link: "/pt/guia/vinculos" },
+      { text: "Imprimir ou salvar em PDF", link: "/pt/guia/imprimir" }
     ]
   },
   {
@@ -82,6 +84,7 @@ const sidebarEn = [
       { text: "Add elements", link: "/guide/add-elements" }
     ]
   },
+  { text: "One look for the whole table", link: "/guide/table-look" },
   {
     text: "Freeform Sheet",
     items: [
@@ -89,7 +92,8 @@ const sidebarEn = [
       { text: "The layout editor", link: "/guide/layout-editor" },
       { text: "Pages and backgrounds", link: "/guide/pages-and-backgrounds" },
       { text: "Elements", link: "/guide/elements" },
-      { text: "Data links", link: "/guide/data-links" }
+      { text: "Data links", link: "/guide/data-links" },
+      { text: "Print or save as PDF", link: "/guide/print" }
     ]
   },
   {

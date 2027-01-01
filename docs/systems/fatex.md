@@ -56,4 +56,4 @@ Clicking a skill rolls the FateX way and posts the regular FateX chat card. On r
 
 ## Included example
 
-The module ships a hand-drawn FateX example sheet: see [Sharing and examples](/guide/sharing#included-examples).
+The module ships a hand-drawn FateX example sheet: see [Sharing and examples](/guide/sharing#included-example).

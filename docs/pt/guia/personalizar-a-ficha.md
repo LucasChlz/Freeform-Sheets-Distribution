@@ -27,7 +27,7 @@ No topo ficam **Salvar personalização**, desfazer, refazer e o botão de fecha
 - **Selecionar e mover:** os cliques na ficha selecionam blocos. Nada é rolado nem editado sem querer.
 - **Usar a ficha:** os cliques passam para a ficha, por exemplo para abrir outra aba dela e personalizá-la também.
 
-O painel tem as seções **Elementos adicionados**, **Bloco selecionado**, **Arte**, **Mudanças**, **Modelos e compartilhamento** e **Teclado e mouse**. No fim ficam os botões **Documentação** e **Discord**.
+O painel tem as seções **Onde vale** (para o Mestre, e para quem abre uma ficha quando a mesa tem um visual), **Elementos adicionados**, **Bloco selecionado**, **Arte**, **Mudanças**, **Modelos e compartilhamento** e **Teclado e mouse**. No fim ficam os botões **Documentação** e **Discord**.
 
 ![A ficha do FateX com o personalizador aberto ao lado: o bloco de aspectos está selecionado e uma arte de pergaminho aparece por trás](/img/pt/personalizador.png)
 
@@ -60,6 +60,7 @@ Logo abaixo:
 
 - **Na frente do resto:** põe o bloco por cima dos vizinhos.
 - **Escondido:** esconde o bloco, mas o espaço dele continua reservado, para os outros blocos não pularem de lugar.
+- **Fechar o espaço que ele deixa:** aparece quando o bloco está escondido. Os blocos depois dele sobem e ocupam o lugar.
 
 ::: warning Mover muda só o desenho
 O espaço original do bloco continua ocupado na ficha. Para tirar o bloco de vez do lugar dele, use **Soltar do lugar**, logo abaixo.
@@ -126,6 +127,10 @@ Clique em **Salvar personalização** ou use <kbd>Ctrl</kbd>+<kbd>S</kbd>. Se vo
 
 A personalização vale para a ficha em que foi feita. Se o personagem passar a usar outra ficha, ela deixa de aparecer, e volta quando ele voltar para a ficha original.
 
+## Para um personagem ou para todos
+
+O Mestre pode salvar uma personalização para todas as fichas de um tipo de uma vez, em **Onde vale**. Veja [Um visual para a mesa toda](/pt/guia/visual-da-mesa).
+
 ## Modelos e compartilhamento
 
 Na seção **Modelos e compartilhamento**:
@@ -133,7 +138,7 @@ Na seção **Modelos e compartilhamento**:
 - **Salvar como modelo para todos** (só o Mestre): guarda a personalização como um modelo com nome, disponível para a mesa inteira.
 - **Modelo** e **Aplicar nesta ficha**: qualquer dono aplica um modelo na própria ficha. O modelo é copiado, então mudar ou excluir o modelo depois não muda as fichas que já o usaram.
 - **Excluir modelo** (só o Mestre).
-- **Exportar personalização** e **Importar personalização…**: salvam e carregam a personalização num arquivo JSON, para levar a outro mundo ou passar para alguém. Um layout da Ficha Livre (de **Exportar layout**) não é uma personalização: importado aqui, ele oferece trocar a ficha do personagem para a Ficha Livre com esse layout.
+- **Exportar personalização** e **Importar personalização…**: salvam e carregam a personalização num arquivo JSON, com a arte dentro, para levar a outro mundo ou passar para alguém. Um layout da Ficha Livre (de **Exportar layout**) não é uma personalização: importado aqui, ele oferece trocar a ficha do personagem para a Ficha Livre com esse layout.
 - **Remover toda a personalização**: volta a ficha a ser exatamente como o sistema desenha. Ainda dá para desfazer antes de salvar.
 
 ## Teclado e mouse

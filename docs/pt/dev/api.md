@@ -42,6 +42,10 @@ A API fica disponível a partir do gancho `init` do Foundry. Para usá-la assim 
 | Valores personalizados | `actor.flags["freeform-sheets"].data` |
 | Modelos de personalização | configuração de mundo `freeform-sheets.skinTemplates` |
 | Modelos de layout | configuração de mundo `freeform-sheets.layoutTemplates` |
+| Visual da mesa, fichas do sistema | configuração de mundo `freeform-sheets.tableLooks` |
+| Visual da mesa, Fichas Livres | configuração de mundo `freeform-sheets.tableLayouts` |
+
+`getLayout` e `getSkin` devolvem o que está salvo no personagem, e `null` para quem segue o visual da mesa.
 
 Prefira a API a mexer nessas flags diretamente: a API normaliza os dados e dispara os ganchos.
 
